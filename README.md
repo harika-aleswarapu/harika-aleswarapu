@@ -5,7 +5,7 @@
 - **Focus:** Backend engineering, microservices routing, API verification, clean Git workflows
 - **Experience:** AI Language Data Annotator (Freelance) — AdLive (Nov 2025 – Jan 2026)
 - **Training:** Java Full Stack Development — QSpiders / JSpiders
-- **Contact:** haarikaaleswarapu@gmail.com
+- **Contact:** haarikaaleswarapu@gmail.com | [LinkedIn](https://www.linkedin.com/in/aleswarapu-harika/)
 
 ## Tech Stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
