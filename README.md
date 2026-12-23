@@ -21,3 +21,4 @@
 ## Featured Projects
 - **Ride Booking Backend System (Rapido Microservices):** Modular `apigateway` and `customerservice` architecture with layered Spring Boot components, PostgreSQL persistence, Docker builds, and Postman API checks.
 - **JobMatch AI:** Skill-matching and gap-analysis web app (Hack Devengers 2.0 Certificate of Appreciation).
+- **Heart Disease Prediction System:** Machine learning model built to predict heart disease risk using patient clinical attributes.
